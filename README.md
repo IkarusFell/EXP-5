@@ -2,7 +2,7 @@
 
 | **Name: Parthiban S** | | **Reg. No.: 26019501** | |
 |---|---|---|---|
-| **Date: 21/11/2026** | | **Batch / Section:  19EE305-26ODJ150** | |
+| **Date: 21/10/2026** | | **Batch / Section:  19EE305-26ODJ150** | |
 
 ---
 
